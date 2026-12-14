@@ -91,7 +91,7 @@ def run_evaluation(mode: str = "full", top_k: int = 4) -> dict:
     if mode == "full":
         llm = ChatGroq(
             groq_api_key=api_key,
-            model_name=get_groq_model_name(),
+            model_name=get_groq_model_name(api_key=api_key),
             temperature=0.1,
         )
         graph = build_smartdocs_graph(
