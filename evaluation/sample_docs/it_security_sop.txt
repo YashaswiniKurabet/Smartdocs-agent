@@ -1,0 +1,18 @@
+ACME TECH SOLUTIONS - IT SECURITY & ACCESS SOP
+
+1. Password and Multi-Factor Authentication (MFA)
+All employees must use passwords of at least 14 characters combining uppercase letters, lowercase letters, numbers, and symbols.
+Multi-Factor Authentication (MFA) is mandatory for all company accounts, including email, VPN, GitHub, and cloud consoles.
+
+2. Device Encryption and Screen Lock
+Company-issued laptops must have full-disk encryption enabled (BitLocker on Windows, FileVault on macOS).
+Screens must automatically lock after 5 minutes of inactivity.
+
+3. Phishing and Incident Reporting
+Employees must never share credentials or click suspicious links. Any suspected phishing email or security incident must be reported to the Security Operations Center (SOC) at security@acmetech.internal within 1 hour of discovery.
+
+4. VPN and Remote Access
+When working remotely or on public Wi-Fi, employees must connect through the corporate WireGuard VPN before accessing internal repositories or staging environments.
+
+5. Removable Media
+Personal USB drives and unapproved external storage devices are strictly prohibited on company laptops.
