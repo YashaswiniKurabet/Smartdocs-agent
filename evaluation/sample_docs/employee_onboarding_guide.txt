@@ -1,0 +1,20 @@
+ACME TECH SOLUTIONS - NEW EMPLOYEE ONBOARDING GUIDE
+
+1. Day 1 Checklist
+On your first day, report to the People Operations desk at 9:30 AM to collect your employee badge and company laptop.
+Complete your I-9 / tax documentation and set up your corporate email and Okta SSO account with IT Support.
+
+2. First Week Training
+All new hires must complete three mandatory modules in the Learning Portal within their first 7 days:
+- Information Security Awareness
+- Workplace Ethics & Anti-Harassment
+- Git & Engineering Workflow Basics (for technical roles)
+
+3. Buddy Program
+Every new employee is paired with an Onboarding Buddy from their department for the first 30 days to help with team norms, tooling, and questions.
+
+4. 30-60-90 Day Check-ins
+Managers conduct formal check-ins at Day 30, Day 60, and Day 90 to review goals, feedback, and probation confirmation.
+
+5. Benefits Enrollment
+Health, dental, and vision insurance enrollment must be completed within 15 days of the start date through the BenefitsMax portal.

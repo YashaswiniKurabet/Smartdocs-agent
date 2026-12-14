@@ -25,4 +25,8 @@ jobs:
 
     - name: Syntax & Lint Verification
       run: |
-        python -m py_compile app.py
+        python -m py_compile app.py agent/graph.py agent/nodes.py agent/routing.py agent/state.py tools/document_search.py tools/summarization.py tools/keyword_extraction.py services/document_loader.py services/embeddings.py services/vector_store.py evaluation/evaluator.py utils/helpers.py utils/logging_config.py
+
+    - name: Run Unit & Integration Tests
+      run: |
+        pytest -v

@@ -1,4 +1,10 @@
 venv/
+.venv/
 __pycache__/
+*.py[cod]
 temp_uploads/
 .env
+.streamlit/secrets.toml
+*.log
+.pytest_cache/
+evaluation/results/

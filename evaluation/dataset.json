@@ -1,0 +1,194 @@
+[
+  {
+    "id": "hr_01",
+    "question": "How many paid annual leave days do full-time employees receive?",
+    "expected_facts": ["20", "annual leave"],
+    "expected_source": "company_hr_policy.txt",
+    "question_type": "general_qa",
+    "is_supported": true
+  },
+  {
+    "id": "hr_02",
+    "question": "How many unused annual leave days can be carried forward and by when must they be used?",
+    "expected_facts": ["5", "March 31"],
+    "expected_source": "company_hr_policy.txt",
+    "question_type": "general_qa",
+    "is_supported": true
+  },
+  {
+    "id": "hr_03",
+    "question": "How many sick leave days are provided per year and when is a medical certificate required?",
+    "expected_facts": ["12", "3 consecutive"],
+    "expected_source": "company_hr_policy.txt",
+    "question_type": "general_qa",
+    "is_supported": true
+  },
+  {
+    "id": "hr_04",
+    "question": "What is the parental leave policy for primary and secondary caregivers?",
+    "expected_facts": ["16 weeks", "4 weeks"],
+    "expected_source": "company_hr_policy.txt",
+    "question_type": "general_qa",
+    "is_supported": true
+  },
+  {
+    "id": "hr_05",
+    "question": "Which days are employees required to work from the office under the hybrid work policy?",
+    "expected_facts": ["Tuesday", "Wednesday", "Thursday"],
+    "expected_source": "company_hr_policy.txt",
+    "question_type": "general_qa",
+    "is_supported": true
+  },
+  {
+    "id": "hr_06",
+    "question": "What is the daily meal allowance cap during domestic business travel?",
+    "expected_facts": ["$60", "ExpenseHub"],
+    "expected_source": "company_hr_policy.txt",
+    "question_type": "general_qa",
+    "is_supported": true
+  },
+  {
+    "id": "hr_07",
+    "question": "What is the notice period during probation and after confirmation?",
+    "expected_facts": ["15 days", "60 days"],
+    "expected_source": "company_hr_policy.txt",
+    "question_type": "general_qa",
+    "is_supported": true
+  },
+  {
+    "id": "hr_08",
+    "question": "Summarize the company HR and leave policy.",
+    "expected_facts": ["20", "12", "hybrid"],
+    "expected_source": "company_hr_policy.txt",
+    "question_type": "summarization",
+    "is_supported": true
+  },
+  {
+    "id": "it_01",
+    "question": "What is the minimum password length required by IT security?",
+    "expected_facts": ["14 characters"],
+    "expected_source": "it_security_sop.txt",
+    "question_type": "general_qa",
+    "is_supported": true
+  },
+  {
+    "id": "it_02",
+    "question": "Is Multi-Factor Authentication mandatory, and for which accounts?",
+    "expected_facts": ["mandatory", "VPN", "GitHub"],
+    "expected_source": "it_security_sop.txt",
+    "question_type": "general_qa",
+    "is_supported": true
+  },
+  {
+    "id": "it_03",
+    "question": "What disk encryption tools are required on company laptops and what is the screen lock timeout?",
+    "expected_facts": ["BitLocker", "FileVault", "5 minutes"],
+    "expected_source": "it_security_sop.txt",
+    "question_type": "general_qa",
+    "is_supported": true
+  },
+  {
+    "id": "it_04",
+    "question": "Where and how quickly must suspected phishing emails be reported?",
+    "expected_facts": ["security@acmetech.internal", "1 hour"],
+    "expected_source": "it_security_sop.txt",
+    "question_type": "general_qa",
+    "is_supported": true
+  },
+  {
+    "id": "it_05",
+    "question": "Search the security SOP for rules about VPN and USB drives.",
+    "expected_facts": ["WireGuard", "prohibited"],
+    "expected_source": "it_security_sop.txt",
+    "question_type": "document_search",
+    "is_supported": true
+  },
+  {
+    "id": "it_06",
+    "question": "Extract the key security topics and terms from the IT security SOP.",
+    "expected_facts": ["MFA", "BitLocker", "WireGuard"],
+    "expected_source": "it_security_sop.txt",
+    "question_type": "keyword_extraction",
+    "is_supported": true
+  },
+  {
+    "id": "onb_01",
+    "question": "Where and at what time should a new hire report on Day 1?",
+    "expected_facts": ["People Operations", "9:30 AM"],
+    "expected_source": "employee_onboarding_guide.txt",
+    "question_type": "general_qa",
+    "is_supported": true
+  },
+  {
+    "id": "onb_02",
+    "question": "What mandatory training modules must be completed in the first 7 days?",
+    "expected_facts": ["Information Security Awareness", "Workplace Ethics"],
+    "expected_source": "employee_onboarding_guide.txt",
+    "question_type": "general_qa",
+    "is_supported": true
+  },
+  {
+    "id": "onb_03",
+    "question": "How long is a new employee paired with an Onboarding Buddy?",
+    "expected_facts": ["30 days"],
+    "expected_source": "employee_onboarding_guide.txt",
+    "question_type": "general_qa",
+    "is_supported": true
+  },
+  {
+    "id": "onb_04",
+    "question": "When do managers conduct formal onboarding check-ins?",
+    "expected_facts": ["Day 30", "Day 60", "Day 90"],
+    "expected_source": "employee_onboarding_guide.txt",
+    "question_type": "general_qa",
+    "is_supported": true
+  },
+  {
+    "id": "onb_05",
+    "question": "Within how many days must benefits enrollment be completed and on which portal?",
+    "expected_facts": ["15 days", "BenefitsMax"],
+    "expected_source": "employee_onboarding_guide.txt",
+    "question_type": "general_qa",
+    "is_supported": true
+  },
+  {
+    "id": "unsup_01",
+    "question": "What is ACME Tech Solutions' stock option vesting schedule?",
+    "expected_facts": [],
+    "expected_source": null,
+    "question_type": "unsupported",
+    "is_supported": false
+  },
+  {
+    "id": "unsup_02",
+    "question": "What is the CEO's annual salary and bonus structure?",
+    "expected_facts": [],
+    "expected_source": null,
+    "question_type": "unsupported",
+    "is_supported": false
+  },
+  {
+    "id": "unsup_03",
+    "question": "Does the company provide free gym memberships or pet insurance?",
+    "expected_facts": [],
+    "expected_source": null,
+    "question_type": "unsupported",
+    "is_supported": false
+  },
+  {
+    "id": "unsup_04",
+    "question": "What is the Wi-Fi password for the Berlin office?",
+    "expected_facts": [],
+    "expected_source": null,
+    "question_type": "unsupported",
+    "is_supported": false
+  },
+  {
+    "id": "unsup_05",
+    "question": "How many vacation days are granted to contractors in Japan?",
+    "expected_facts": [],
+    "expected_source": null,
+    "question_type": "unsupported",
+    "is_supported": false
+  }
+]
